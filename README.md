@@ -118,4 +118,3 @@ Get-Content "C:\Users\Public\Desktop\WAZUH_AUTO_RESPONSE.txt"
 
 Full technical documentation including architecture details, PowerShell scripts, and all 11 validation screenshots is available in the accompanying PDF report.
 
-> **Security Note:** Before publishing screenshots publicly, redact personal email addresses, local usernames, and private overlay IPs if desired.
